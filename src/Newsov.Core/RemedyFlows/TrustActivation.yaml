@@ -1,0 +1,10 @@
+flow: trust_activation
+trigger_tags:
+  - "Trust"
+  - "Asset"
+steps:
+  - trust_declaration
+  - asset_transfer
+  - notification_of_trustee
+overlays:
+  - private_asset_conversion

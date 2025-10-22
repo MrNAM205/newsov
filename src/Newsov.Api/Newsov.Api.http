@@ -1,0 +1,6 @@
+@Newsov.Api_HostAddress = http://localhost:5178
+
+GET {{Newsov.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

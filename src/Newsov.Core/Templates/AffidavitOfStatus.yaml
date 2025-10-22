@@ -1,0 +1,8 @@
+template: affidavit_of_status
+jurisdiction: Lawful (Natural)
+fields:
+  - full_name: "John Doe"
+  - date_of_birth: "January 1, 1980"
+  - declaration: >
+      I, a living man, do hereby declare my lawful status and reject all statutory presumptions.
+  - signature: "John Doe"

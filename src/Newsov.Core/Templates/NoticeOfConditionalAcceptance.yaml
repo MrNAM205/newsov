@@ -1,0 +1,8 @@
+template: notice_of_conditional_acceptance
+jurisdiction: Lawful (UCC)
+fields:
+  - respondent_name: "Jane Smith"
+  - date: "October 21, 2025"
+  - offer_details: >
+      This is a conditional acceptance for the offer dated [Offer Date].
+  - signature: "John Doe"

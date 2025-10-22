@@ -1,0 +1,31 @@
+overlays:
+  - name: david_straight
+    keywords: ["SSN"]
+    tag: "🏛️ Legal (Statutory)"
+    overlay: "via David Straight"
+    suggestion: "Affidavit of Status + Trust Declaration"
+  - name: tax_parser
+    keywords: ["W-2", "1040"]
+    tag: "Tax Document"
+    overlay: "via Tax Parser"
+    suggestion: "Review statutory presumptions; consider status correction flow"
+  - name: anna_von_reitz_land_jurisdiction
+    keywords: ["land jurisdiction", "jural assembly", "on the land", "common law"]
+    tag: "Lawful (Land)"
+    overlay: "via Anna Von Reitz"
+    suggestion: "Flag maritime presumptions and highlight lawful assembly rights."
+  - name: eucadia_commercial_remedy
+    keywords: ["private banking", "lawful contract", "trust activation", "adhesion contract", "invoice", "UCC filing"]
+    tag: "Lawful (Commerce)"
+    overlay: "via EUCADIA"
+    suggestion: "Flag commercial vs private asset language and highlight UCC opt-out paths."
+  - name: marc_stevens_jurisdiction_challenge
+    keywords: ["jurisdictional challenge", "administrative court", "burden of proof"]
+    tag: "Lawful (Dialogic)"
+    overlay: "via Marc Stevens"
+    suggestion: "Flag lack of injured party and highlight burden of proof logic."
+  - name: brandon_joe_williams_contractual_exit
+    keywords: ["contractual exit", "revocation of signature", "rescind"]
+    tag: "Lawful (Contract)"
+    overlay: "via Brandon Joe Williams"
+    suggestion: "Review contractual obligations and consider a revocation of signature."

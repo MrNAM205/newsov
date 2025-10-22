@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "jV1GHYMNBOqbXjKBqJLjrecNasmVQDrSTxdoMktHE5w=",
+  "Source": "Newsov.Api",
+  "BasePath": "_content/Newsov.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

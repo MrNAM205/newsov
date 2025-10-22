@@ -1,0 +1,47 @@
+﻿{
+    "runtimes":  {
+                     "nodejs":  {
+                                    "error":  "Failed to get Node.js info. Is Node.js installed and in PATH?"
+                                },
+                     "dotnet":  {
+                                    "sdks":  {
+
+                                             },
+                                    "runtimes":  [
+                                                     "Microsoft.NETCore.App 6.0.35 [C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App]",
+                                                     "Microsoft.NETCore.App 8.0.11 [C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App]",
+                                                     "Microsoft.WindowsDesktop.App 6.0.35 [C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App]",
+                                                     "Microsoft.WindowsDesktop.App 8.0.11 [C:\\Program Files\\dotnet\\shared\\Microsoft.WindowsDesktop.App]"
+                                                 ]
+                                },
+                     "python":  {
+                                    "error":  "Failed to get Python info. Is Python installed and in PATH?"
+                                }
+                 },
+    "hostname":  "VEROBRIX",
+    "os":  {
+               "architecture":  "64-bit",
+               "productName":  null,
+               "build":  "26200",
+               "version":  "10.0.26200",
+               "installDate":  "\/Date(1760581711000)\/"
+           },
+    "timestamp":  "2025-10-19T06:02:06.5505435-05:00",
+    "hardware":  {
+                     "gpu":  [
+                                 {
+                                     "adapterRAM_MB":  128,
+                                     "name":  "Intel(R) Iris(R) Xe Graphics",
+                                     "driverVersion":  "31.0.101.5382"
+                                 }
+                             ],
+                     "cpu":  {
+                                 "logicalProcessors":  12,
+                                 "name":  "13th Gen Intel(R) Core(TM) i7-1355U",
+                                 "cores":  10
+                             },
+                     "memory":  {
+                                    "totalPhysicalMB":  0
+                                }
+                 }
+}

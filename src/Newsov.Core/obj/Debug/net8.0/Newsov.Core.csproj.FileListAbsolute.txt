@@ -1,0 +1,12 @@
+c:\Users\dabes\Desktop\newsov\src\Newsov.Core\bin\Debug\net8.0\Newsov.Core.deps.json
+c:\Users\dabes\Desktop\newsov\src\Newsov.Core\bin\Debug\net8.0\Newsov.Core.dll
+c:\Users\dabes\Desktop\newsov\src\Newsov.Core\bin\Debug\net8.0\Newsov.Core.pdb
+c:\Users\dabes\Desktop\newsov\src\Newsov.Core\obj\Debug\net8.0\Newsov.Core.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\dabes\Desktop\newsov\src\Newsov.Core\obj\Debug\net8.0\Newsov.Core.AssemblyInfoInputs.cache
+c:\Users\dabes\Desktop\newsov\src\Newsov.Core\obj\Debug\net8.0\Newsov.Core.AssemblyInfo.cs
+c:\Users\dabes\Desktop\newsov\src\Newsov.Core\obj\Debug\net8.0\Newsov.Core.csproj.CoreCompileInputs.cache
+c:\Users\dabes\Desktop\newsov\src\Newsov.Core\obj\Debug\net8.0\Newsov.Core.dll
+c:\Users\dabes\Desktop\newsov\src\Newsov.Core\obj\Debug\net8.0\refint\Newsov.Core.dll
+c:\Users\dabes\Desktop\newsov\src\Newsov.Core\obj\Debug\net8.0\Newsov.Core.pdb
+c:\Users\dabes\Desktop\newsov\src\Newsov.Core\obj\Debug\net8.0\ref\Newsov.Core.dll
+c:\Users\dabes\Desktop\newsov\src\Newsov.Core\obj\Debug\net8.0\Newsov.Core.csproj.AssemblyReference.cache

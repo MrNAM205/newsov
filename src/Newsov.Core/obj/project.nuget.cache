@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "JJXT54yaBZEpN0e7CQMIWXqM9mPg6Z6Nsmq7p3ld7g72QTDVnv/Rg4FgyNuSf/05f/aDpiAOBeTIKG0YbHf4Vw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\dabes\\Desktop\\newsov\\src\\Newsov.Core\\Newsov.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dabes\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\9.0.10\\microsoft.extensions.configuration.abstractions.9.0.10.nupkg.sha512",
+    "C:\\Users\\dabes\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.10\\microsoft.extensions.primitives.9.0.10.nupkg.sha512",
+    "C:\\Users\\dabes\\.nuget\\packages\\yamldotnet\\13.7.1\\yamldotnet.13.7.1.nupkg.sha512"
+  ],
+  "logs": []
+}

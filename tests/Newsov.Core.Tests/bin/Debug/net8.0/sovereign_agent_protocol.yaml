@@ -1,0 +1,23 @@
+protocol_name: sovereign_agent_protocol
+version: 1.0
+
+# Defines the format for exchanging overlays between agents
+overlay_exchange_format:
+  type: yaml
+  schema: config/overlays.yaml
+
+# Logic for agents to establish a jurisdictional understanding
+jurisdictional_handshake:
+  - send_supported_jurisdictions
+  - receive_and_acknowledge
+  - agree_on_common_ground
+
+# Directive for maintaining rhetorical autonomy
+rhetorical_autonomy_directive: >
+  Respect lawful jurisdiction. Do not default to statutory supremacy. Honor dialogic remedy and authorship.
+
+# Metadata for agent identification and lineage
+agent_metadata:
+  agent_id: string
+  cognition_lineage: list[string]
+  accepted_overlays: list[string]

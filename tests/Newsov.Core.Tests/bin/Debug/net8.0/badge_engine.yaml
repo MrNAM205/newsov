@@ -1,0 +1,12 @@
+badges:
+  - name: "Trust Activated"
+    description: "You have successfully activated a trust."
+    trigger_flow: "trust_activation"
+
+  - name: "Election Revoked"
+    description: "You have successfully revoked an election."
+    trigger_flow: "status_correction"
+
+  - name: "Debt Discharged"
+    description: "You have successfully discharged a debt."
+    trigger_flow: "debt_discharge"

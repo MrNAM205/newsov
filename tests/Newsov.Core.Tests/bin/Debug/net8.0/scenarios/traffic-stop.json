@@ -1,0 +1,7 @@
+{
+  "Id": "traffic-stop",
+  "Name": "Traffic Stop",
+  "Description": "Routine traffic stop scenario.",
+  "Documents": ["driver-license"],
+  "InitialTags": ["Administrative"]
+}
