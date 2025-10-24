@@ -1,9 +1,0 @@
-template: debt_discharge_declaration
-jurisdiction: Lawful (UCC)
-fields:
-  - debtor_name: "John Doe"
-  - creditor_name: "Creditor Inc."
-  - amount: "10,000.00"
-  - declaration: >
-      This is a declaration of debt discharge based on UCC principles.
-  - signature: "John Doe"

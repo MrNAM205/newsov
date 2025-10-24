@@ -1,8 +1,0 @@
-template: revocation_of_election
-jurisdiction: Lawful (Natural)
-fields:
-  - full_name: "John Doe"
-  - date: "October 21, 2025"
-  - revocation_statement: >
-      I hereby revoke any and all previous elections to be treated as a U.S. citizen for tax purposes.
-  - signature: "John Doe"

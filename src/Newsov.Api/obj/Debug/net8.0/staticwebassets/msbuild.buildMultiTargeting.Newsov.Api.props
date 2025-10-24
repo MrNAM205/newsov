@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\Newsov.Api.props" />
-</Project>

@@ -1,9 +1,0 @@
-flow: debt_discharge
-trigger_tags:
-  - "UCC"
-  - "Debt"
-steps:
-  - debt_discharge_declaration
-  - notification_to_creditor
-overlays:
-  - ucc_trust_overlays

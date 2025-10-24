@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtualenv
+.env
+env/
+venv/
+ENV/
+
+# Node
+node_modules/
+
+# IDE
+.idea/
+.vscode/

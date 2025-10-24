@@ -1,6 +1,0 @@
-name: "IRS Audit"
-description: "A simulation of an IRS audit scenario."
-initial_content: "This is a notice of audit from the IRS."
-available_overlays:
-  - "david_straight"
-  - "tax_parser"

@@ -1,9 +1,0 @@
-flow: conditional_acceptance
-trigger_tags:
-  - "Offer"
-  - "Contract"
-steps:
-  - notice_of_conditional_acceptance
-  - proof_of_service
-overlays:
-  - carl_miller_remedy_logic

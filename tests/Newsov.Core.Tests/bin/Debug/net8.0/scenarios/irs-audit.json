@@ -1,7 +1,0 @@
-{
-  "Id": "irs-audit",
-  "Name": "IRS Audit",
-  "Description": "Simulate an IRS audit involving tax documents.",
-  "Documents": ["W-2","1040"],
-  "InitialTags": ["Tax Document"]
-}

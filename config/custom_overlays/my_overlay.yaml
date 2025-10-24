@@ -1,6 +1,0 @@
-overlays:
-  - name: my_custom_overlay
-    keywords: ["my keyword"]
-    tag: "Custom Tag"
-    overlay: "via My Overlay"
-    suggestion: "This is a custom suggestion."
